@@ -1,0 +1,151 @@
+suburb,property_type,rooms,bathrooms,land_size,schools_nearby,sale_year,sold_price
+Clayton,house,3,2,677,3,2026,1180000
+Clayton,house,3,2,697,2,2026,1060500
+Clayton,house,3,1,620,2,2026,958500
+Clayton,house,2,1,640,1,2026,1231000
+Clayton,house,6,4,784,4,2026,1501000
+Clayton,house,4,3,563,3,2026,1395000
+Clayton,house,6,3,758,4,2026,1960000
+Clayton,house,3,2,773,2,2026,1160000
+Clayton,house,3,2,711,2,2026,1506000
+Clayton,house,3,1,697,3,2026,1400000
+Glen Waverley,house,6,4,699,4,2026,1990000
+Glen Waverley,house,4,2,658,3,2026,1636000
+Glen Waverley,house,6,2,653,4,2026,1818000
+Glen Waverley,house,3,1,821,2,2026,1255500
+Glen Waverley,house,4,2,656,3,2026,1300000
+Glen Waverley,house,5,3,650,4,2026,2160000
+Glen Waverley,house,4,2,741,3,2026,1585000
+Glen Waverley,house,5,2,759,4,2026,2038000
+Glen Waverley,house,4,2,657,2,2026,1730000
+Glen Waverley,house,5,2,655,3,2026,1695000
+Yarraville,house,3,1,337,2,2026,955000
+Yarraville,house,2,1,444,1,2026,1117000
+Yarraville,house,5,3,498,3,2026,1570000
+Yarraville,house,3,1,464,2,2026,1060000
+Yarraville,house,3,2,341,2,2026,1463777
+Yarraville,house,3,1,301,2,2026,1000000
+Yarraville,house,3,1,359,3,2026,1257000
+Yarraville,house,2,1,130,1,2026,932000
+Yarraville,house,4,2,450,3,2026,1160000
+Yarraville,house,4,2,558,3,2026,1751000
+Clayton,house,3,1,600,2,2025,980000
+Clayton,unit,2,1,150,2,2026,590000
+Clayton,unit,3,2,250,3,2026,870000
+Clayton,apartment,2,2,0,2,2025,480000
+Clayton,house,4,2,720,4,2026,1350000
+Clayton,house,3,2,650,3,2026,1120000
+Clayton,apartment,1,1,0,1,2026,390000
+Clayton,unit,3,2,220,2,2025,710000
+Clayton,house,5,3,780,4,2026,1550000
+Clayton,house,3,1,590,2,2026,1010000
+Clayton,unit,4,3,300,3,2026,980000
+Clayton,apartment,2,1,0,2,2025,450000
+Clayton,house,4,2,680,3,2026,1280000
+Clayton,unit,2,1,180,2,2026,605000
+Clayton,house,3,2,710,3,2025,1180000
+Clayton,house,2,1,550,2,2026,890000
+Clayton,unit,3,2,240,3,2026,850000
+Clayton,apartment,2,2,0,2,2026,510000
+Clayton,house,4,3,750,4,2026,1420000
+Clayton,house,3,1,620,2,2025,1050000
+Glen Waverley,house,4,2,650,4,2026,1700000
+Glen Waverley,house,5,3,720,5,2025,2400000
+Glen Waverley,unit,2,1,200,3,2026,780000
+Glen Waverley,unit,3,2,300,4,2026,1150000
+Glen Waverley,house,3,2,680,3,2026,1450000
+Glen Waverley,house,4,3,800,5,2026,2100000
+Glen Waverley,apartment,2,2,0,3,2025,650000
+Glen Waverley,house,5,4,850,5,2026,2800000
+Glen Waverley,unit,3,2,250,3,2026,920000
+Glen Waverley,house,4,2,700,4,2025,1650000
+Glen Waverley,unit,4,3,350,4,2026,1350000
+Glen Waverley,house,3,1,640,3,2026,1380000
+Glen Waverley,house,5,3,750,5,2026,2250000
+Glen Waverley,unit,2,1,180,2,2025,740000
+Glen Waverley,house,4,2,710,4,2026,1820000
+Glen Waverley,apartment,1,1,0,2,2026,450000
+Glen Waverley,house,5,3,790,5,2026,2550000
+Glen Waverley,unit,3,2,280,3,2025,1080000
+Glen Waverley,house,4,3,730,4,2026,1950000
+Glen Waverley,house,3,2,660,3,2026,1520000
+Yarraville,house,3,1,320,2,2026,1120000
+Yarraville,house,4,2,410,3,2025,1680000
+Yarraville,unit,3,2,200,2,2026,980000
+Yarraville,house,2,1,250,2,2026,950000
+Yarraville,unit,2,1,120,1,2026,620000
+Yarraville,house,3,2,350,3,2025,1350000
+Yarraville,house,4,2,450,3,2026,1850000
+Yarraville,unit,2,1,150,2,2026,820000
+Yarraville,apartment,2,2,0,2,2026,680000
+Yarraville,house,3,1,280,2,2026,1080000
+Yarraville,house,3,2,380,3,2026,1420000
+Yarraville,unit,1,1,80,1,2025,450000
+Yarraville,house,2,1,220,2,2026,890000
+Yarraville,house,4,3,480,3,2026,1920000
+Yarraville,unit,3,2,220,3,2026,1050000
+Yarraville,house,3,1,310,2,2025,1180000
+Yarraville,apartment,1,1,0,1,2026,420000
+Yarraville,house,4,2,420,3,2026,1710000
+Yarraville,house,3,2,340,2,2026,1290000
+Yarraville,house,2,1,260,2,2026,970000
+Clayton,house,4,2,690,3,2026,1285000
+Clayton,unit,2,1,165,2,2025,615000
+Clayton,house,3,1,580,2,2026,1045000
+Clayton,apartment,2,2,0,2,2026,525000
+Clayton,house,5,3,745,4,2026,1490000
+Clayton,unit,3,2,230,3,2025,820000
+Clayton,house,3,2,610,3,2026,1105000
+Clayton,house,2,1,540,2,2026,920000
+Clayton,apartment,1,1,0,1,2025,410000
+Clayton,house,4,3,715,4,2026,1375000
+Clayton,unit,2,1,140,2,2026,585000
+Clayton,house,3,1,605,2,2026,1070000
+Clayton,unit,4,2,290,3,2026,940000
+Clayton,house,5,2,760,4,2025,1425000
+Clayton,apartment,2,1,0,2,2026,475000
+Clayton,house,3,2,670,3,2026,1155000
+Clayton,house,4,2,705,3,2026,1310000
+Clayton,unit,3,1,210,2,2025,760000
+Clayton,house,2,1,530,2,2026,895000
+Clayton,apartment,3,2,0,3,2026,650000
+Glen Waverley,house,5,3,765,5,2026,2350000
+Glen Waverley,house,4,2,685,4,2025,1750000
+Glen Waverley,unit,3,2,275,3,2026,1125000
+Glen Waverley,house,3,2,640,3,2026,1480000
+Glen Waverley,apartment,2,2,0,3,2026,690000
+Glen Waverley,house,4,3,790,5,2026,2050000
+Glen Waverley,house,5,4,820,5,2025,2650000
+Glen Waverley,unit,2,1,190,2,2026,795000
+Glen Waverley,house,3,1,655,3,2026,1410000
+Glen Waverley,house,4,2,725,4,2026,1880000
+Glen Waverley,unit,4,2,320,4,2025,1280000
+Glen Waverley,apartment,1,1,0,2,2026,480000
+Glen Waverley,house,5,3,740,4,2026,2180000
+Glen Waverley,house,4,3,770,5,2026,1985000
+Glen Waverley,unit,3,2,260,3,2026,1050000
+Glen Waverley,house,3,2,670,3,2025,1545000
+Glen Waverley,house,5,2,710,4,2026,1890000
+Glen Waverley,apartment,2,1,0,2,2026,610000
+Glen Waverley,house,4,2,695,4,2026,1775000
+Glen Waverley,unit,2,1,210,3,2025,840000
+Yarraville,house,3,2,365,3,2026,1385000
+Yarraville,house,2,1,235,2,2026,925000
+Yarraville,unit,2,1,135,1,2025,660000
+Yarraville,house,4,2,430,3,2026,1780000
+Yarraville,house,3,1,295,2,2026,1110000
+Yarraville,apartment,2,2,0,2,2026,710000
+Yarraville,house,3,2,390,3,2025,1455000
+Yarraville,unit,3,2,215,2,2026,1015000
+Yarraville,house,2,1,270,2,2026,995000
+Yarraville,house,4,3,470,3,2026,1890000
+Yarraville,house,3,1,335,2,2026,1165000
+Yarraville,unit,1,1,90,1,2026,485000
+Yarraville,house,3,2,355,2,2025,1325000
+Yarraville,apartment,1,1,0,1,2026,440000
+Yarraville,house,4,2,405,3,2026,1650000
+Yarraville,house,2,1,210,2,2026,870000
+Yarraville,unit,2,1,160,2,2025,845000
+Yarraville,house,3,1,305,2,2026,1090000
+Yarraville,house,4,2,445,3,2026,1825000
+Yarraville,unit,3,2,195,2,2026,960000
