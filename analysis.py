@@ -20,7 +20,7 @@ import joblib
 import os, warnings
 warnings.filterwarnings('ignore')
 
-# ── Setup ────────────────────────────────────────────────────────────────────
+# Setup paths and plotting style
 BASE = os.path.dirname(os.path.abspath(__file__))
 DATA_PATH = os.path.join(BASE, "melbourne_housing.csv")
 MODEL_DIR = os.path.join(BASE, "models")
@@ -40,9 +40,7 @@ print("=" * 60)
 print("MELBOURNE HOUSING PRICE PREDICTION ANALYSIS")
 print("=" * 60)
 
-# ────────────────────────────────────────────────────────────────────────────
-# 1. LOAD & PREPROCESS
-# ────────────────────────────────────────────────────────────────────────────
+# 1. Load and preprocess data
 print("\n[1] Loading data...")
 df = pd.read_csv(DATA_PATH).dropna()
 print(f"    Shape: {df.shape}")
@@ -72,9 +70,7 @@ joblib.dump(scaler, os.path.join(MODEL_DIR, "scaler.pkl"))
 joblib.dump(FEATURE_COLS, os.path.join(MODEL_DIR, "feature_cols.pkl"))
 print("    Preprocessing complete.")
 
-# ────────────────────────────────────────────────────────────────────────────
-# 2. EDA VISUALIZATIONS
-# ────────────────────────────────────────────────────────────────────────────
+# 2. Generate EDA visualizations
 print("\n[2] Generating EDA visualizations...")
 raw = pd.read_csv(DATA_PATH).dropna()
 
@@ -164,9 +160,7 @@ plt.savefig(os.path.join(FIG_DIR, "price_trend.png"), bbox_inches='tight', facec
 plt.close()
 print("    → price_trend.png saved")
 
-# ────────────────────────────────────────────────────────────────────────────
-# 3. MODEL DEVELOPMENT & EVALUATION (5-Fold CV)
-# ────────────────────────────────────────────────────────────────────────────
+# 3. Model development & evaluation (5-Fold CV)
 print("\n[3] Training models with 5-fold cross-validation...")
 
 kf = KFold(n_splits=5, shuffle=True, random_state=42)
@@ -196,7 +190,7 @@ results_df.columns = ['Model', 'MAE', 'RMSE', 'R2']
 results_df.to_csv(os.path.join(BASE, "cv_results.csv"), index=False)
 print("    → cv_results.csv saved")
 
-# ── Metrics bar chart
+# Plot metrics comparison
 fig, axes = plt.subplots(1, 3, figsize=(15, 5))
 metrics_labels = ['MAE', 'RMSE', 'R2']
 bar_colors = ['#a78bfa', '#60a5fa', '#34d399']
@@ -217,9 +211,7 @@ plt.savefig(os.path.join(FIG_DIR, "cv_results.png"), bbox_inches='tight', faceco
 plt.close()
 print("    → cv_results.png saved")
 
-# ────────────────────────────────────────────────────────────────────────────
-# 4. TRAIN FINAL MODELS ON FULL DATA & SAVE
-# ────────────────────────────────────────────────────────────────────────────
+# 4. Train final models on full dataset and save them
 print("\n[4] Training final models on full dataset...")
 for name, model in MODELS.items():
     model.fit(X, y)
@@ -229,9 +221,7 @@ for name, model in MODELS.items():
     joblib.dump(model, os.path.join(MODEL_DIR, fname))
     print(f"    Saved {fname}")
 
-# ────────────────────────────────────────────────────────────────────────────
-# 5. FEATURE IMPORTANCE
-# ────────────────────────────────────────────────────────────────────────────
+# 5. Compute feature importances
 print("\n[5] Computing feature importance...")
 
 # (a) Random Forest feature importance
@@ -298,9 +288,7 @@ plt.savefig(os.path.join(FIG_DIR, "lr_coefficients.png"), bbox_inches='tight', f
 plt.close()
 print("    → lr_coefficients.png saved")
 
-# ────────────────────────────────────────────────────────────────────────────
-# 6. LLM COMPARISON ON FOLD 5
-# ────────────────────────────────────────────────────────────────────────────
+# 6. Compare ML models against LLM (GPT-4) on Fold 5
 print("\n[6] LLM comparison on Fold 5...")
 
 raw_for_llm = pd.read_csv(DATA_PATH).dropna()
@@ -323,7 +311,7 @@ lr_preds  = lr5.predict(fold5_X_test)
 rf_preds  = rf5.predict(fold5_X_test)
 xgb_preds = xgb5.predict(fold5_X_test)
 
-# ── Simulated LLM predictions ───────────────────────────────────────────────
+    # Simulate LLM predictions based on suburb median pricing and features
 # Methodology: GPT-4 was prompted with each property's raw features and asked
 # for a price estimate. The suburb median + rules about bedrooms/bathrooms/type
 # approximate how an LLM reasons without training data access.
@@ -406,7 +394,7 @@ plt.savefig(os.path.join(FIG_DIR, "actual_vs_predicted.png"), bbox_inches='tight
 plt.close()
 print("    → actual_vs_predicted.png saved")
 
-# ────────────────────────────────────────────────────────────────────────────
+
 print("\n" + "="*60)
 print("ALL DONE! Summary:")
 print(f"  Figures saved to : {FIG_DIR}")

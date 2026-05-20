@@ -150,7 +150,7 @@ hr { border-color: #1e2332 !important; }
 </style>
 """, unsafe_allow_html=True)
 
-# ── Load models ──────────────────────────────────────────────────────────────
+# Load trained models and scaler
 MODEL_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "models")
 
 @st.cache_resource
@@ -175,7 +175,7 @@ if not models:
     st.error("No trained models found. Run `python3 analysis.py` first.")
     st.stop()
 
-# ── Header ────────────────────────────────────────────────────────────────────
+# Render page header
 st.markdown("""
 <div style="margin-bottom:1.5rem;">
   <div style="font-size:0.7rem;font-weight:700;color:#38bdf8;text-transform:uppercase;letter-spacing:0.15em;margin-bottom:0.3rem;">REAL ESTATE ANALYTICS</div>
@@ -184,7 +184,7 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-# ── Sidebar ────────────────────────────────────────────────────────────────────
+# Sidebar controls for property features
 with st.sidebar:
     st.markdown('<div style="font-size:1.1rem;font-weight:700;color:#e2e8f0;margin-bottom:1.5rem;padding-bottom:0.75rem;border-bottom:1px solid #1e2332;">⚙️ Property Details</div>', unsafe_allow_html=True)
 
@@ -201,7 +201,7 @@ with st.sidebar:
     st.divider()
     st.markdown('<div style="font-size:0.7rem;color:#334155;text-align:center;">Data: realestate.com.au</div>', unsafe_allow_html=True)
 
-# ── Build input ───────────────────────────────────────────────────────────────
+# Build input DataFrame from user inputs
 def build_input():
     row = {
         "rooms": rooms, "bathrooms": bathrooms,
@@ -242,7 +242,7 @@ bench   = BENCHMARKS[suburb]
 vs_med  = prediction - bench["median"]
 vs_sign = "↑" if vs_med > 0 else "↓"
 
-# ── Layout ────────────────────────────────────────────────────────────────────
+# Layout structure for prediction and visualizations
 col_main, col_right = st.columns([3, 2], gap="large")
 
 with col_main:
@@ -361,7 +361,7 @@ with col_right:
         </div>
         """, unsafe_allow_html=True)
 
-# ── Feature Importance ────────────────────────────────────────────────────────
+# Random Forest Feature Importance Chart
 st.divider()
 fi_path = os.path.join(MODEL_DIR, "feature_importance.pkl")
 if os.path.exists(fi_path):
@@ -392,7 +392,7 @@ if os.path.exists(fi_path):
     st.pyplot(fig2, use_container_width=True)
     plt.close()
 
-# ── LLM Comparison ────────────────────────────────────────────────────────────
+# LLM vs Machine Learning comparison table
 fold5_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fold5_llm_comparison.csv")
 if os.path.exists(fold5_path):
     st.divider()

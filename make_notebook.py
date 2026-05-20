@@ -23,7 +23,7 @@ Data collected manually from [realestate.com.au](https://www.realestate.com.au) 
 5. LLM Comparison on Fold 5  
 """))
 
-cells.append(code("""# ── Imports ──────────────────────────────────────────────────────────────────
+cells.append(code("""# Imports
 import pandas as pd
 import numpy as np
 import matplotlib
