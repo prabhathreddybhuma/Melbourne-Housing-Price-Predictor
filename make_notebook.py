@@ -26,9 +26,9 @@ Data collected manually from [realestate.com.au](https://www.realestate.com.au) 
 cells.append(code("""# Imports
 import pandas as pd
 import numpy as np
-import matplotlib
-matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+# Enable inline plotting for Jupyter Notebook
+%matplotlib inline
 import seaborn as sns
 from sklearn.model_selection import KFold, cross_validate
 from sklearn.preprocessing import StandardScaler
